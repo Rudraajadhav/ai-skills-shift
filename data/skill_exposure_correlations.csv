@@ -1,0 +1,36 @@
+Skill,Correlation,Category,N
+Programming,0.4547746611144473,Technical Skills,859
+Reading Comprehension,0.3716303774918015,Content Skills,859
+Writing,0.36867258030195943,Content Skills,859
+Active Listening,0.3381167569783702,Content Skills,859
+Speaking,0.2969057103879529,Content Skills,859
+Active Learning,0.2820068872519494,Process Skills,859
+Persuasion,0.2535215935545028,Social Skills,859
+Critical Thinking,0.24424629089123062,Process Skills,859
+Complex Problem Solving,0.23379333876317523,Complex Problem Solving,859
+Mathematics,0.2225163646536932,Content Skills,859
+Negotiation,0.22010637853175943,Social Skills,859
+Systems Analysis,0.21450028642262,Systems Skills,859
+Systems Evaluation,0.20519185509402627,Systems Skills,859
+Judgment and Decision Making,0.2000640664197078,Systems Skills,859
+Operations Analysis,0.19011066966566528,Technical Skills,859
+Learning Strategies,0.18749644105480343,Process Skills,859
+Instructing,0.1563420413206152,Social Skills,859
+Technology Design,0.14356285928898377,Technical Skills,859
+Time Management,0.14025268955354536,Resource Management,859
+Social Perceptiveness,0.12650384460164235,Social Skills,859
+Service Orientation,0.12003339358967723,Social Skills,859
+Management of Financial Resources,0.09423314458801396,Resource Management,859
+Management of Personnel Resources,0.07452388224592708,Resource Management,859
+Coordination,0.055942255674056335,Social Skills,859
+Monitoring,0.023973953414967296,Process Skills,859
+Science,-0.003103961894655266,Content Skills,859
+Management of Material Resources,-0.027427318754323738,Resource Management,859
+Installation,-0.15770098470803914,Technical Skills,859
+Quality Control Analysis,-0.3086669934229263,Technical Skills,859
+Equipment Selection,-0.34302201163600937,Technical Skills,859
+Repairing,-0.3468368107286384,Technical Skills,859
+Equipment Maintenance,-0.3642627142054605,Technical Skills,859
+Troubleshooting,-0.39666532815587685,Technical Skills,859
+Operations Monitoring,-0.40370312805655334,Technical Skills,859
+Operation and Control,-0.4562328673073495,Technical Skills,859
